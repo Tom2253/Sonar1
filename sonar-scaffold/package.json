@@ -1,0 +1,17 @@
+{
+  "name": "sonar",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Elbow Beach Ventures — UK climate market coverage tool",
+  "type": "module",
+  "scripts": {
+    "ingest:companies-house": "node workers/companies-house/ingest.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "dotenv": "^16.4.5"
+  }
+}
